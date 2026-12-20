@@ -34,7 +34,7 @@ Use [`lin-community/lin-pkg-template`](https://github.com/lin-community/lin-pkg-
   - `description` (≤ 500 chars)
   - `description_zh` (≤ 500 chars)
   - `license` (≤ 120 chars, e.g. `"Apache-2.0"`)
-  - `lin` (optional minimum/required Lin toolchain version, e.g. `">=0.18.0"`)
+  - `lin` (optional minimum/required Lin toolchain version, e.g. `">=0.19.1"`)
 
 Example root `lin.toml`:
 
@@ -43,7 +43,7 @@ Example root `lin.toml`:
 name = "my_pkg"
 version = "0.1.0"
 entry = "src"
-lin = ">=0.18.0"
+lin = ">=0.19.1"
 description = "Concise one-sentence English description."
 description_zh = "简明的一句话中文描述。"
 license = "Apache-2.0"
