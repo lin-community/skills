@@ -43,6 +43,7 @@ Example root `lin.toml`:
 name = "my_pkg"
 version = "0.1.0"
 entry = "src"
+lin = ">=0.18.0"
 description = "Concise one-sentence English description."
 description_zh = "简明的一句话中文描述。"
 license = "Apache-2.0"
