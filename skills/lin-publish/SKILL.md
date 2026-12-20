@@ -68,7 +68,7 @@ lin check --deny-warnings
 lin test
 ```
 
-In GitHub Actions CI, install Lin via the official installer (`install.sh` / `install.ps1`) and add `$HOME/.lin/bin` to `GITHUB_PATH`. On **Lin 0.17.1+ / 0.18.0**, do **not** manually export `LIN_HOME`—the toolchain resolves its own home automatically.
+In GitHub Actions CI, install Lin via the official installer (`install.sh` / `install.ps1`) and add `$HOME/.lin/bin` to `GITHUB_PATH`. On **Lin 0.19.1+**, do **not** manually export `LIN_HOME`—the toolchain resolves its own home automatically.
 
 ---
 
@@ -164,4 +164,4 @@ For maintainers reviewing a registration issue:
 - [ ] **Deleting a Pure-Lin `Wanted` row after publishing an FFI wrapper:** Keep the Pure-Lin item in `Wanted` and list the FFI package under `Available` with `(ffi)`.
 - [ ] **Putting version numbers in `awesome-lin` entries:** Omit version numbers; `packages` is the single source of truth.
 - [ ] **Forgetting `README.zh-CN.md`:** Keep English and Chinese READMEs synchronized in `awesome-lin`.
-- [ ] **Manually setting `LIN_HOME` in CI:** Unnecessary on `lin 0.17.1+` / `0.18.0`.
+- [ ] **Manually setting `LIN_HOME` in CI:** Unnecessary on `lin 0.19.1+`.
