@@ -6,6 +6,7 @@ Official community collection of [Agent Skills](https://agentskills.io/) for the
 
 | Skill | Description |
 | :--- | :--- |
+| [`lin-lang`](skills/lin-lang/SKILL.md) | Practical guide, syntax/pitfall cheat sheet, and live local API lookup workflow for writing, testing, and debugging Lin (`0.19.3+`) code. |
 | [`lin-publish`](skills/lin-publish/SKILL.md) | End-to-end workflow for preparing, publishing, and registering Lin packages on [`linlang-dev/packages`](https://github.com/linlang-dev/packages) and submitting or claiming entries in [`lin-community/awesome-lin`](https://github.com/lin-community/awesome-lin). |
 
 ## Installation
